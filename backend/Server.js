@@ -2,7 +2,7 @@ const express = require("express");
 const mongoose = require("mongoose");
 const cors = require("cors");
 const stockRoutes = require("./Routes/StockRoutes");
-require("dotenv").config(); // load .env
+require("dotenv").config(); 
 
 const app = express();
 app.use(cors());
@@ -19,9 +19,8 @@ mongoose
 // Routes
 app.use("/api/stock", stockRoutes);
 
-//
-// ✅ --- Login & Signup Routes ---
-//
+
+// Login & Signup Routes
 const users = []; // temporary in-memory user storage
 
 // Signup
@@ -62,9 +61,7 @@ app.post("/login", (req, res) => {
   });
 });
 
-//
-// ✅ Default Route
-//
+//  Default Route
 app.get("/", (req, res) => {
   res.send("Server is running successfully 🚀");
 });
